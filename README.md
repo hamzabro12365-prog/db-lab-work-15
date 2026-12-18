@@ -10,9 +10,6 @@ For fellow students or anyone starting out in tech, here is how these two platfo
 
 By combining the two, I can back up my networking with real, tangible proof of my skills. I am incredibly excited to keep optimizing both profiles as I advance in my AI and engineering journey
 
-
-
-editted again=
 Code Storage and Version Control: It acts as a secure cloud drive for your code, tracking every single change you make so you can roll back errors easily.
 
 Showcase Portfolio: It allows you to host and display your coding projects
